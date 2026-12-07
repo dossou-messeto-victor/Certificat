@@ -1,3 +1,11 @@
+# 📂 Portfolio - Victor Dossou
+
+Bienvenue sur mon dépôt ! Vous trouverez ici mon CV et mes certifications.
+
+👉 **[Télécharger mon CV (PDF)](./documents/CV_DOSSOU_messeto_Victor.pdf)**
+
+---
+
 ## 🎓 Mes Certifications
 
 | Domaine | Certification | Aperçu / Lien |
